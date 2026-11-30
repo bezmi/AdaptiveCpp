@@ -209,6 +209,9 @@ bool LLVMToCLSPVTranslator::toBackendFlavor(llvm::Module &M, PassHandler &PH) {
     }
   }
 
+  replaceLLVMModfWithAcppBuiltins(M);
+  replaceFRemWithAcppBuiltins(M);
+
   std::string BuiltinBitcodeFile = common::filesystem::join_path(
       getBitcodePath(), "libkernel-sscp-clspv-full.bc");
 
