@@ -2,7 +2,7 @@ name: macOS Metal backend
 
 on:
   push:
-    branches: [ develop ]
+    branches: [ develop, ci-test-metal-2304 ]
   pull_request:
     branches: [ develop ]
 
